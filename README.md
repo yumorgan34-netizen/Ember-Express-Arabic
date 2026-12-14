@@ -57,6 +57,25 @@
 
 > ملفات الحفظ خارج نطاق التعريب تمامًا.
 
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-intro-scene.webp"><img src="docs/screenshots/02-intro-scene.webp" width="420"></a><br><sub>مشهد افتتاحي مع الترجمة</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-dialogue-octo-office.webp"><img src="docs/screenshots/03-dialogue-octo-office.webp" width="420"></a><br><sub>حوار أوكتو داخل المكتب</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-hacking-terminal.webp"><img src="docs/screenshots/04-hacking-terminal.webp" width="420"></a><br><sub>لعبة الاختراق والشرح بالعربية</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-dialogue-miali.webp"><img src="docs/screenshots/05-dialogue-miali.webp" width="420"></a><br><sub>حوار ميالي وظهور اسم المتحدث</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-dialogue-octo-lab.webp"><img src="docs/screenshots/06-dialogue-octo-lab.webp" width="420"></a><br><sub>حوار أوكتو في الممر</sub></td>
+</tr>
+</table>
+
 ## حدود التعريب
 
 - أسماء الأعلام وبعض أسماء الاستوديو تبقى لاتينية عن قصد.
